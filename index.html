@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Comunicación Asertiva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚡ Conexión Asertiva</h1>
+        <p>Eliminando el Cuello de Botella Operativo entre Ventas & Logística</p>
+    </header>
+
+    <div class="container">
+
+        <!-- FASE 1 -->
+        <section class="card card-1">
+            <h2>🧠 Fase 1: Responsabilidad Absoluta (Lo Intrapersonal)</h2>
+            <p style="margin-bottom: 15px; font-weight: 500;">Para expresarte con claridad, primero debes gobernar tu propio caos:</p>
+            <ul>
+                <li><strong>Dueño de ti mismo:</strong> Sé estricto y 100% responsable de tus acciones, palabras e incluso de tus pensamientos antes de lanzar un reclamo.</li>
+                <li><strong>Foco en el Destino:</strong> Habla, piensa y actúa orientándote <span class="highlight">únicamente hacia la solución</span>. Buscar culpables congestiona el almacén.</li>
+                <li><strong>El Botón de Pausa:</strong> Cuando no comprendas una orden o requerimiento, ¡detente! Hazte preguntas a ti mismo o cuestiona directamente al emisor de forma limpia.</li>
+            </ul>
+        </section>
+
+        <!-- FASE 2 -->
+        <section class="card card-2">
+            <h2>🤝 Fase 2: Comunicación con el Entorno (Interpersonal)</h2>
+            <ul>
+                <li><strong>Regla de Oro: Prohibido Suponer.</strong> Nunca asumas las intenciones ni lo que la otra persona "quiso decir". Pregunta y valida.</li>
+            </ul>
+            
+            <div class="alert-box">
+                <h3>⚠️ La Única Excepción Corporativa</h3>
+                <p>Las suposiciones e hipótesis <strong>sí están permitidas</strong> únicamente si corresponden a proyecciones del negocio perfectamente argumentadas y fundamentadas con datos comprobables (Ejemplo: <em>"Suponemos que el precio de este insumo caerá un 15% el próximo mes según el reporte técnico..."</em>). Si es un simple "decir por decir", carece de validez y se descarta del flujo.</p>
+            </div>
+        </section>
+
+        <!-- FASE 3 -->
+        <section class="card card-3">
+            <h2>📢 Fase 3: Asertividad & El Bucle de Hechos</h2>
+            <p style="margin-bottom: 15px;"><strong>Asertividad:</strong> Comunicarse de forma clara, segura y directa, sin pasividad pero sin agresión.</p>
+            
+            <h4 style="margin: 15px 0 10px 0;">1. Habla en Primera Persona</h4>
+            <p style="color: var(--text-light); margin-bottom: 15px;">Empieza tus oraciones adueñándote de tu criterio: <em>"Yo pienso...", "Yo considero...", "Desde mi punto de vista..."</em>.</p>
+
+            <h4 style="margin: 15px 0 10px 0;">2. El Bucle de Hechos Completos</h4>
+            <p>Ataca directamente el <span class="highlight">Comportamiento</span>, nunca a la identidad de tu compañero.</p>
+            
+            <div class="bucle-box">
+                <div class="bucle-node">1. Comportamiento</div>
+                <div class="bucle-node">2. Impacto (+ / -)</div>
+                <div class="bucle-node">3. Modificación del Comportamiento</div>
+            </div>
+
+            <div class="interactive-simulator">
+                <h4 style="margin-bottom: 10px;">🎮 Simulador de Mensajes Interactivos:</h4>
+                <p style="font-size: 0.9rem; margin-bottom: 15px; color: var(--text-light);">Haz clic en los botones para ver la diferencia de impacto entre las áreas:</p>
+                <button class="sim-btn" onclick="simular('ventas-error')">Ventas (Mal emitido)</button>
+                <button class="sim-btn" onclick="simular('ventas-asertivo')">Ventas (Asertivo)</button>
+                <button class="sim-btn" onclick="simular('logistica-error')">Logística (Mal emitido)</button>
+                <button class="sim-btn" onclick="simular('logistica-asertivo')">Logística (Asertivo)</button>
+                
+                <div class="sim-output" id="output-box">Selecciona una acción arriba para evaluar la efectividad comunicativa...</div>
+            </div>
+        </section>
+
+        <!-- FASE 4 -->
+        <section class="card card-4">
+            <h2>👀 Fase 4: Enfoque Curioso & Reducción de Estrés</h2>
+            <p style="line-height: 1.6; margin-bottom: 20px;">
+                Presta atención a lo que la otra persona comunica de manera genuina y curiosa. No olvides que en otra situación, <strong>¡esa persona podrías ser tú!</strong> Ponle empatía al flujo logístico.
+            </p>
+            
+            <p style="text-align: center; font-weight: bold; margin-bottom: 10px;">¿Nivel de estrés al límite entre áreas? Presiona la claridad:</p>
+            <button class="btn-funny" id="btn-antiestres">🚨 claridad 🚨</button>
+
+            <!-- CONTENIDO DINÁMICO JAVASCRIPT -->
+            <div id="pantalla-humor" class="hidden">
+                <h3 style="text-transform: uppercase;">¡Momento de Calma Colectiva!</h3>
+                <p style="margin-top: 5px; font-weight: 500;">En la mano tenemos 5 dedos</p>
+                <span class="finger-icon">🖕</span>
+                <p style="font-weight: bold; font-size: 1.1rem; color: #2d3436;">¡Tú eres la del medio! 😎</p>
+                <p style="font-size: 0.95rem; color: #555; margin-top: 8px;">Respira hondo, rompe la tensión con una sonrisa, no supongas cosas y regresa al bucle asertivo.</p>
+            </div>
+
+            <!-- NUEVO BUZÓN DE CRÍTICA PROVOCADOR -->
+            <div id="buzon-desahogo" class="provocation-box hidden">
+                <h3>✍️ PASO FINAL </h3>
+                <p style="font-size: 0.95rem; color: #2d3436; font-weight: 500;">
+                    Escribe aquí abajo toda tu crítica destructiva. Adelante <strong style="color: #d63031;">redacta tu opinion inecesaria</strong> y tu mensaje sera leido existosamente.
+                </p>
+                <textarea id="textarea-critica" placeholder="si supieras lo que vale el oro ya estarias trabajando"></textarea>
+                <button class="btn-send-void" onclick="enviarAlVacio()">Enviar al Director </button>
+                <div id="void-message"></div>
+            </div>
+   
+
+    <script src="script.js"></script>
+</body>
+</html>
